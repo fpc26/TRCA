@@ -43,7 +43,8 @@ A work-AI seat being “for legitimate work” does not remove LLM06. Unbounded 
 - **Model token** — the key or credit pool one workflow spends. Not the billed token count, not a person’s login, and not a vendor meter such as a Security Compute Unit or a Google Security Token.
 - **Tokenmaxxing** — not the attack. Spending an allowance the account already pays for, before the period ends. The goal is to use as much of that quota as the period allows. A high usage report is the same pattern. No critical service degrades.
 - **Token Torching** — a public 2026 name for burning tokens while the model does allowed work. It names the bill. It does not name abuse of a valid seat, or a shared token that degrades a critical service.
-- **Agentic Service Degradation** — several critical services share one model token. Spending the month degrades all of them. New work does not start, or it degrades, and the work falls back on the human queue.
+- **Agentic Service Degradation (ASD)** — several critical services share one model token. Spending the month degrades all of them. New work does not start, or it degrades, and the work falls back on the human queue.
+- **Agentic Offensive Framework (AoF)** — software that uses AI agents to carry out stages of an intrusion with little human input. Not a fifth class. See [agentic-offensive-frameworks.md](agentic-offensive-frameworks.md).
 
 ## Why the class is needed
 

@@ -22,6 +22,7 @@ The pages below are the definition, the evidence, and the controls. They do not 
 | [Industry gap](docs/industry-gap.md) | What OWASP, ATT&CK, and ATLAS already name, and what they still miss. |
 | [Controls](docs/controls.md) | The hardening order for systems that are already running. |
 | [Agentic SOC](docs/agentic-soc.md) | The published investigator meters, and what a spent allowance does to new investigations. |
+| [Agentic Offensive Frameworks](docs/agentic-offensive-frameworks.md) | The AI attack frameworks that public reports name, and where they meet the four classes. |
 | [Public evidence](docs/public-evidence.md) | Which 2026 reports are cases, which are not attacks, and which numbers are not used. |
 | [Trade winds](docs/trade-winds.md) | Each public report, dated, with how many of the four that article contains. |
 | [Timeline](timeline/README.md) | Those events in date order. |
@@ -37,6 +38,8 @@ The pages below are the definition, the evidence, and the controls. They do not 
 | **Abuse of a valid seat** | Insider seat. A login that still works, used to spend the company AI allowance. No break-in is required. |
 | **Tokenmaxxing** | Not the attack. Spending an allowance the account already pays for, before the period ends. No critical service is degraded. |
 | **Agentic Service Degradation** | Several critical services share one model token. Spending the month degrades all of them. New work on the important service does not start, or it comes back thinner, and the work falls back on the human queue. |
+| **ASD** | Short for Agentic Service Degradation, the fourth class. |
+| **Agentic Offensive Framework (AoF)** | Software that uses AI agents to carry out stages of an intrusion with little human input. ARTEX is one example. A report about one is scored by the four classes like any other, and is 0 of 4 when it names no meter. |
 | **Model token** | The key or credit pool one workflow spends. Not the billed token count, not a person’s login, and not a vendor meter such as a Security Compute Unit or a Google Security Token. |
 
 ## What this asks of the frameworks

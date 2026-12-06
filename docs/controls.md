@@ -19,6 +19,17 @@ One action per class. The same four are written out, with the current-use note a
 6. Write down what still runs, and what the human queue takes, when that token’s month is spent.
 7. When someone gives notice, cut the work-AI seat with VPN, mail, and badge.
 
+## Against an agentic offensive framework
+
+These lines map the FBI and GTIG advice onto the meter. The source is named on each line. The last two are reasoning, not a published recommendation.
+
+- **Short-lived, narrowly scoped credentials.** Replace permanent machine credentials, which include model keys where the vendor supports it, with short-lived ones with task-specific permissions. FBI PSA, 5 December 2026. GTIG, 30 October 2026. Stolen key.
+- **Close the doors on AI apps and gateways.** Change default administrator credentials, finish installs, and keep settings endpoints behind a login. Amazon Threat Intelligence, as reported by The Hacker News on 16 November 2026. Stolen key.
+- **Alert on the meter.** Unexpected spend or unusual usage is a signal, by identity and by service. Amazon Threat Intelligence. Add rate limits and a volume baseline on APIs, as the FBI advises, and apply the same idea to the allowance. Stolen key, Runaway agent.
+- **Human approval before sensitive actions.** An internal AI tool that reads outside content such as email, invoices, or tickets should not start payments, change records, or change settings without a person approving. FBI PSA.
+- **Triage before the model.** Group and deduplicate repeated events with fixed rules before any paid AI look, and cap how much context one investigation can grow. This is the fourth action above, applied to attack-speed volume. Reasoned.
+- **Fund containment separately.** Where possible, automated revocation and isolation should not depend on the same allowance as AI investigation, and the fallback when that allowance is spent should be written down. Reasoned. Agentic Service Degradation.
+
 ## What a vendor cap does not do
 
 Investigator products already sell a finite allowance. That shows the meter exists. A cap can stop an unbounded invoice. It does not, by itself, keep company chat from spending the month a critical service needs. That split is the fourth action.
