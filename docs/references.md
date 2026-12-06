@@ -77,4 +77,20 @@ Token Torching, the Kaspersky Denial-of-Wallet note, and the “target is the ag
 
 - Google Threat Intelligence Group and Mandiant, 2 Nov 2026, The Rise of LLMJacking. More than $100,000 in a day, and some organizations reached $1 million before access was revoked. Stolen key. No named organization. https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models
 
+## Filed 6 Dec 2026
 
+- CloudSEK, 30 Nov 2026, React2Keys. Stolen AI provider keys and Claude Code OAuth tokens at 400 organizations, with stolen tokens used to run requests billed to victims. Stolen key. No dollar amount. https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft
+- BleepingComputer, Bill Toulas, 30 Nov 2026, AI-powered React2Keys campaign steals secrets from 400 organizations. Second outlet for the same research. https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/
+
+## Agentic offensive frameworks
+
+Context for [agentic-offensive-frameworks.md](agentic-offensive-frameworks.md). None of these is a case on the evidence page.
+
+- FBI, 5 Dec 2026, PSA I-120526-PSA, Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector. https://www.ic3.gov/PSA/2026/PSA261205
+- BleepingComputer, Lawrence Abrams, 6 Dec 2026, FBI urges automated defenses against AI-powered cyberattacks. https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/
+- FBI, 13 Nov 2026, FLASH-20261113-001, Threat Overview of ARTEX Autonomous Penetration Testing Framework. https://www.ic3.gov/CSA/2026/261113.pdf
+- BleepingComputer, Lawrence Abrams, 15 Nov 2026, FBI warns ARTEX AI hacking tool is powering global cyberattacks. https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/
+- Google Threat Intelligence Group, 30 Oct 2026, ARTEX and Friends: Enter Agentic Offensive Frameworks. https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks
+- Microsoft Security Research and Threat Intelligence, 21 Oct 2026, AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise. https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/
+- The Hacker News, Swati Khandelwal, 16 Nov 2026, Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys. Amazon cannot verify the outcomes the agents reported. No invoice. https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html
+- Elastic Security, Potential Agentic Offensive Frameworks User Agent, detection rule. Cited for the term only. https://www.elastic.co/guide/en/security/current/potential-agentic-offensive-frameworks-user-agent.html

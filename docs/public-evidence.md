@@ -1,6 +1,6 @@
 # Public evidence (what is proven vs what is still a gap)
 
-Retrieved through 3 November 2026. First-person bills are cited as *reported*, not as audited shutdowns.
+Retrieved through 6 December 2026. First-person bills are cited as *reported*, not as audited shutdowns.
 
 ## Proven: Stolen key
 
@@ -39,6 +39,7 @@ Dollar amounts below are printed only with the source on the same line.
 - **Tens to hundreds of thousands / 24 to 48 hours** — Wiz, 20 Oct 2026. Search-ad phishing, then attacker-owned projects linked to the victim billing account. Gemini calls ran in those projects. Wiz reports charges in that range and does not name an organization or show one invoice. One class: Stolen key. Not the same page as the ModernTV post. https://www.wiz.io/blog/from-phishing-to-llmjacking
 - **Up to about $1,700** — BleepingComputer, 19 Oct 2026, OpenCode. Provider API keys for 1.4% of Console users were exposed. Users reported unauthorized charges from several hundred dollars to about $1,700. OpenCode did not print those amounts itself and said reimbursement was possible. One class: Stolen key. https://www.bleepingcomputer.com/news/security/opencode-hack-exposes-api-keys-amid-ai-distillation-attacks
 - **More than $100,000 in a day, and $1 million before revocation** — Google Threat Intelligence Group and Mandiant, 2 Nov 2026, [The Rise of LLMJacking](https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models). Mandiant responded to several 2026 incidents in financial services, retail, technology, and transportation, in North America, South America, and Asia Pacific. The page says fraudulent charges exceeded $100,000 in a single day, and cumulative charges at some organizations reached $1 million before access was revoked. One actor made more than 500,000 model calls in under eight hours through stolen keys on Jet Night, and that service passed nearly $1 million in token costs to the victim. UNC6993 passed $100,000 after creating more keys in the victim’s projects. No organization is named. No invoice is shown. The page does not say the bill was collected. One class: Stolen key. Not the 29 September GTIG market note, and not the 20 October Wiz billing-account report. Help Net Security, Dark Reading, CSO Online, Infosecurity Magazine, SiliconANGLE, and TechRadar, 2–3 November 2026, are the same report.
+- **Stolen keys and Claude Code login tokens, no dollar amount** — CloudSEK, 30 Nov 2026, [React2Keys](https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft). BleepingComputer, 30 Nov 2026, is the news outlet. From 9 to 19 November an automated campaign used the React2Shell flaw (CVE-2025-55182) on unpatched Node.js servers and stole secrets from at least 19,000 hosts at 400 organizations. The secrets included Anthropic, OpenAI, and Gemini API keys and Claude Code OAuth tokens. CloudSEK says the attacker used the stolen Claude Code tokens to run AI requests billed to victims. No dollar amount and no named victim bill. One class: Stolen key. The page shows no agent loop spending a victim allowance without a ceiling, so it is not scored as Runaway agent. https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft
 
 ## Proven: stolen inference as attacker infrastructure
 
@@ -66,7 +67,7 @@ Security Affairs, 21 Sep 2026, *The Target Is No Longer the Model. It’s the Ag
 
 Agentic Service Degradation is not documented in the wild. The stolen-key cluster is the table above.
 
-Direction that is not a case is in [trade-winds.md](trade-winds.md): Token Torching, the Kaspersky Denial-of-Wallet note, the Security Affairs piece on the agent as the target, the ZDNET LLMjacking note, the published investigator meters, and Dark Reading, 5 October 2026. Cases stay on this page.
+Direction that is not a case is in [trade-winds.md](trade-winds.md): Token Torching, the Kaspersky Denial-of-Wallet note, the Security Affairs piece on the agent as the target, the ZDNET LLMjacking note, the published investigator meters, and Dark Reading, 5 October 2026, and the FBI’s 13 November 2026 FLASH and 5 December 2026 PSA on agentic offensive frameworks. Cases stay on this page.
 
 ## Adjacent, not a hostile case: large work-AI bills
 
@@ -144,4 +145,5 @@ One line per event that belongs on the chronology and is not already a section i
 2026-10-19 | case | Stolen key | BleepingComputer. OpenCode users reported charges up to about $1,700 after provider API keys were exposed. | https://www.bleepingcomputer.com/news/security/opencode-hack-exposes-api-keys-amid-ai-distillation-attacks
 2026-10-20 | case | Stolen key | Wiz. Attacker-owned projects were billed to the victim, with Gemini charges of tens to hundreds of thousands of dollars within 24 to 48 hours. | https://www.wiz.io/blog/from-phishing-to-llmjacking
 2026-11-02 | case | Stolen key | Google Threat Intelligence Group and Mandiant. Stolen keys ran up more than $100,000 in a day, and some organizations reached $1 million before access was revoked. | https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models
+2026-11-30 | case | Stolen key | CloudSEK. React2Keys stole AI provider keys and Claude Code login tokens from 400 organizations, and the stolen tokens ran requests billed to victims. No dollar amount. | https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft
 ```

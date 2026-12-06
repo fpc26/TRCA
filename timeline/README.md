@@ -301,3 +301,27 @@ Case. 1 of 4. Stolen key.
 Google Threat Intelligence Group and Mandiant. Stolen keys ran up more than $100,000 in a day, and some organizations reached $1 million before access was revoked.
 
 [Source](https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models)
+
+### 13 November 2026 — The FBI names ARTEX
+
+Wind. 0 of 4. None of the four classes.
+
+Found: 0 of 4. FBI, 13 November 2026, Threat Overview of ARTEX Autonomous Penetration Testing Framework (FLASH-20261113-001). BleepingComputer, 15 November 2026, is the news outlet. ARTEX is an open-source, LLM-driven agentic framework that the FBI says threat actors have used since at least August 2026. The FLASH names no bill, quota, or spent allowance.
+
+[Source](https://www.ic3.gov/CSA/2026/261113.pdf)
+
+### 30 Nov 2026 — React2Keys stole AI provider keys and Claude Code login tokens from 400 organizations, and the stolen tokens ran requests billed to victims
+
+Case. 1 of 4. Stolen key.
+
+CloudSEK. React2Keys stole AI provider keys and Claude Code login tokens from 400 organizations, and the stolen tokens ran requests billed to victims. No dollar amount.
+
+[Source](https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft)
+
+### 5 December 2026 — The FBI says to automate the response
+
+Wind. 0 of 4. None of the four classes.
+
+Found: 0 of 4. FBI, 5 December 2026, Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector (PSA I-120526-PSA). BleepingComputer, 6 December 2026, is the news outlet. The FBI says core containment should be configured to execute automatically. The PSA names no bill, quota, or spent allowance.
+
+[Source](https://www.ic3.gov/PSA/2026/PSA261205)
