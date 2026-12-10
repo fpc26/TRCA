@@ -8,7 +8,7 @@ If every noisy event can start a paid look, an adversary does not have to break 
 
 ## Accurate claim
 
-EDR and SIEM rules usually stay up on a different bill. What can throttle is machine-speed investigation. People inherit the queue. That is weaker detection if the organization staffed as if the agent was the SOC.
+Endpoint detection and response (EDR) and security information and event management (SIEM) rules usually stay up on a different bill. What can throttle is machine-speed investigation. People inherit the queue. That is weaker detection if the organization staffed as if the agent was the SOC.
 
 The paid investigator can hit its limit. That is not “the SOC goes offline.”
 
@@ -62,3 +62,25 @@ Same class. Not a published TRCA incident. The impact shows up if one token or c
 Where the product allows it, the critical service gets its own allowance. A higher-tier model is a cost choice. It burns a reserved allotment faster. It is not a separate pool.
 
 CARBONATO and CSA *LLMjacking Evolved* show stolen keys already paying for attacker-side agents. If the defender’s investigator shares a monthly allowance with helpdesk or a public app, that spend can land on the investigator’s token. That is the scene. It is not a published case of an investigator quota being spent on purpose. See [public-evidence.md](public-evidence.md).
+
+## When the attack is also automated
+
+This section is a reasoned extension. It is not a published case, and it assigns no number to the fourth class.
+
+On 5 December 2026 the FBI said core containment, revoking compromised credentials and isolating affected systems, should be configured to execute automatically, because AI-enabled attacks run faster than people ([FBI PSA I-120526-PSA](https://www.ic3.gov/PSA/2026/PSA261205)). GTIG describes intrusions "at machine speed" ([GTIG, 30 October 2026](https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks)). Automated containment is not the same as a paid AI investigator. The two meet where an organization lets an agent triage or enrich alerts.
+
+The reasoning, in three steps:
+
+1. Agentic offensive framework activity is noisy. The FBI's reporting template lists compressed bursts of activity and high volumes of failed attempts with small, repeated changes.
+2. If each of those events can start a paid AI look, volume alone can draw down an allowance that other services share.
+3. When the allowance is spent, new investigations stop or come back thinner, and the human queue takes the work. That is Agentic Service Degradation.
+
+What is published: the FBI's description of the traffic, the FBI's call to automate, and the finite investigator allowances in the table above. What is not published: any report that an agentic offensive framework, or anyone, spent an investigator allowance this way.
+
+What would change that: a public report of a quota, throttle, or rate-limit stop in an AI SOC or automated response product during an attack campaign. That would be the first case. Until then this section stays labeled as reasoned.
+
+The action does not wait. Give the critical service its own allowance, group repeated events before any paid look, and write down what the human queue takes when the allowance is spent. See [controls.md](controls.md).
+
+## Takeaway
+
+Run one drill before a campaign does it for you: assume the investigator's allowance runs out in the middle of a burst of alerts. Confirm that classic detection stays up, that someone owns the human queue, and that a written non-AI playbook takes over. Size the investigator's token budget and alert threshold from that drill.

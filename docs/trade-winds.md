@@ -214,3 +214,21 @@ Railway, 21 October 2026, [Security Disclosure: Wednesday October 21st](https://
 
 An unauthorized party may have read customer environment variables that can hold API keys. Inference providers were asked to revoke keys. The page does not show a model call or a bill.
 
+
+## 13 November 2026 — the FBI names ARTEX
+
+**Classes:** none.
+**Found:** 0 of 4.
+
+FBI, 13 November 2026, [Threat Overview of ARTEX Autonomous Penetration Testing Framework](https://www.ic3.gov/CSA/2026/261113.pdf) (FLASH-20261113-001). BleepingComputer, 15 November 2026, [FBI warns ARTEX AI hacking tool is powering global cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/), is the news outlet.
+
+ARTEX is an open-source, LLM-driven agentic framework that the FBI says threat actors have used since at least August 2026, with some intrusions reaching privileged access in under three hours. It calls external model providers. The FLASH describes attack speed and tooling. It names no bill, quota, or spent allowance, and no defender's AI allowance. Not Insider seat, Stolen key, Runaway agent, or Agentic Service Degradation.
+
+## 5 December 2026 — the FBI says to automate the response
+
+**Classes:** none.
+**Found:** 0 of 4.
+
+FBI, 5 December 2026, [Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector](https://www.ic3.gov/PSA/2026/PSA261205) (PSA I-120526-PSA). BleepingComputer, 6 December 2026, [FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/), is the news outlet.
+
+The FBI calls ARTEX “one example of a broader shift” to largely automated attacks and says core containment, such as revoking compromised credentials and isolating affected systems, should be configured to execute automatically. It also recommends short-lived machine credentials, API rate limits, and human validation before an internal AI tool that reads untrusted outside content can start payments or change records. The PSA names no bill, quota, or spent allowance. Context for why defenders will automate. Not a case of Agentic Service Degradation. See [agentic-soc.md](agentic-soc.md).
