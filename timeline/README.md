@@ -118,7 +118,7 @@ The Register, 3 August 2026, on the CrowdStrike 2026 Threat Hunting Report. The 
 
 [Source](https://www.theregister.com/cyber-crime/2026/08/03/ai-is-both-the-weapon-and-the-target-in-latest-wave-of-cyberattacks/5281534)
 
-### 26 Aug 2026 — A voluntary Microsoft spreadsheet
+### 26 Aug 2026 — A voluntary employee spreadsheet of work-AI bills
 
 Wind. 0 of 4. None of the four classes.
 
@@ -238,7 +238,7 @@ Rob Wright, Need for Speed: AI-Driven Attacks Change Security Strategies, 5 Octo
 
 [Source](https://www.darkreading.com/cyber-risk/ai-attacks-security-strategies)
 
-### 13 Oct 2026 — A hijacked admin session linked thirteen outside projects to a dormant ModernTV billing account, Gemini paused near $100,000, and the reported total is high six figures
+### 13 Oct 2026 — A hijacked admin session linked thirteen outside projects to a dormant billing account, Gemini paused near $100,000, and the reported total is high six figures
 
 Case. 1 of 4. Stolen key.
 
