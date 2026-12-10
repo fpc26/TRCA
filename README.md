@@ -9,7 +9,7 @@ TRCA names a pattern that already exists in pieces and is not yet treated as one
 
 > A meter can be spent by abuse of a valid seat or by a stolen credential, until the bill spikes, the quota is gone, or a dependent agentic service degrades. The application may stay up. The vendor may also freeze the project.
 
-Four classes, one allowance: Insider seat, Stolen key, Runaway agent, and Agentic Service Degradation. An agentic SOC investigator is the clearest case of the fourth class, not the whole class. The same pattern applies to any AI feature that shares an allowance with a service that has to stay up.
+Four classes, one allowance: Insider seat, Stolen key, Runaway agent, and Agentic Service Degradation. An agentic security operations center (SOC) investigator is the clearest case of the fourth class, not the whole class. The same pattern applies to any AI feature that shares an allowance with a service that has to stay up.
 
 The pages below are the definition, the evidence, and the controls. They do not include a method for driving a meter. There is not yet a published case of an attacker spending a named agentic investigator on purpose. The controls do not wait for that case.
 
@@ -39,6 +39,7 @@ The pages below are the definition, the evidence, and the controls. They do not 
 | **Tokenmaxxing** | Not the attack. Spending an allowance the account already pays for, before the period ends. No critical service is degraded. |
 | **Agentic Service Degradation** | Several critical services share one model token. Spending the month degrades all of them. New work on the important service does not start, or it comes back thinner, and the work falls back on the human queue. |
 | **ASD** | Short for Agentic Service Degradation, the fourth class. |
+| **SOC** | Security operations center. An agentic SOC uses AI agents to triage, enrich, and write up alerts. |
 | **Agentic Offensive Framework (AoF)** | Software that uses AI agents to carry out stages of an intrusion with little human input. ARTEX is one example. A report about one is scored by the four classes like any other, and is 0 of 4 when it names no meter. |
 | **Model token** | The key or credit pool one workflow spends. Not the billed token count, not a person’s login, and not a vendor meter such as a Security Compute Unit or a Google Security Token. |
 

@@ -8,7 +8,7 @@ If every noisy event can start a paid look, an adversary does not have to break 
 
 ## Accurate claim
 
-EDR and SIEM rules usually stay up on a different bill. What can throttle is machine-speed investigation. People inherit the queue. That is weaker detection if the organization staffed as if the agent was the SOC.
+Endpoint detection and response (EDR) and security information and event management (SIEM) rules usually stay up on a different bill. What can throttle is machine-speed investigation. People inherit the queue. That is weaker detection if the organization staffed as if the agent was the SOC.
 
 The paid investigator can hit its limit. That is not “the SOC goes offline.”
 
@@ -80,3 +80,7 @@ What is published: the FBI's description of the traffic, the FBI's call to autom
 What would change that: a public report of a quota, throttle, or rate-limit stop in an AI SOC or automated response product during an attack campaign. That would be the first case. Until then this section stays labeled as reasoned.
 
 The action does not wait. Give the critical service its own allowance, group repeated events before any paid look, and write down what the human queue takes when the allowance is spent. See [controls.md](controls.md).
+
+## Takeaway
+
+Run one drill before a campaign does it for you: assume the investigator's allowance runs out in the middle of a burst of alerts. Confirm that classic detection stays up, that someone owns the human queue, and that a written non-AI playbook takes over. Size the investigator's token budget and alert threshold from that drill.

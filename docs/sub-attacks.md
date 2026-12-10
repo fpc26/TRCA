@@ -41,7 +41,7 @@ One request. No ceiling. Follow-up tool calls and hidden thinking become a secon
 
 **Action today.**
 
-- Cap the tool calls, the loop, and the spend, per agent.
+- Cap the tool calls, the loop depth and recursion, and the spend, per agent. Add a kill switch that stops a run that passes its ceiling.
 - Count more than the request. Hidden thinking is part of the bill.
 - Do not plan on minting a new key for every job.
 

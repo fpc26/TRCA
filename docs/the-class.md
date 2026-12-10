@@ -56,3 +56,7 @@ Each current name covers a slice:
 - ATLAS AML.T0034.002 names coerced expensive tool calls that consume an API budget. It misses abuse of a valid seat, and it misses a shared token.
 
 None of them, alone, covers a critical service that degrades because it shares a model token with other work. Until one does, the working name is TRCA.
+
+## Takeaway
+
+If your team sorts incidents only by the existing names, a shared allowance that degrades a critical service can go unlabeled. Label each incident with the four classes (table above), then check the meter behind every agentic service it touched. The actions are in [controls.md](controls.md).

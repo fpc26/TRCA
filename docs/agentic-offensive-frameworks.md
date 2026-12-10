@@ -6,9 +6,9 @@ This page is a reading aid. It names the frameworks that public reports name, sa
 
 ## Why an AoF belongs in this record
 
-1. **An AoF needs a model, and a model is a meter.** The FBI says ARTEX has no model of its own and calls external LLM providers. Whose allowance that spends is the TRCA question. The reports reviewed here say little about who pays for the model calls. Where one does, it is stolen keys (item 2).
+1. **An AoF needs a model, and a model is a meter.** The FBI says ARTEX has no model of its own and calls external large language model (LLM) providers. Whose allowance that spends is the TRCA question. The reports reviewed here say little about who pays for the model calls. Where one does, it is stolen keys (item 2).
 2. **Stolen key.** Amazon Threat Intelligence, reported by The Hacker News on 16 November 2026, captured records from agents that were hunting internet-exposed AI apps for provider keys, and that used the stolen keys to run the models behind the search. Amazon has moderate confidence the agents ran on ARTEX. It says it cannot verify the outcomes the agents reported. No invoice and no named victim is shown, so this is context here and not a case on [the evidence page](public-evidence.md).
-3. **Speed on the defender's side.** GTIG describes intrusions "at machine speed." The FBI's 5 December 2026 PSA tells defenders to set core containment to run automatically. Automated response that calls a model sits on an allowance. That is where [Agentic Service Degradation](sub-attacks.md#agentic-service-degradation) would come in. It is a reasoned extension, not a published case. See [agentic-soc.md](agentic-soc.md).
+3. **Speed on the defender's side.** GTIG describes intrusions "at machine speed." The FBI's 5 December 2026 public service announcement (PSA) tells defenders to set core containment to run automatically. Automated response that calls a model sits on an allowance. That is where [Agentic Service Degradation](sub-attacks.md#agentic-service-degradation) would come in. It is a reasoned extension, not a published case. See [agentic-soc.md](agentic-soc.md).
 
 ## Frameworks named in public reports
 
@@ -28,6 +28,7 @@ The list is what the sources name, not a census. Other frameworks and custom har
 - They show AoFs in real intrusions, at speed, and the FBI's call to automate the response.
 - They show an AoF-linked hunt for model keys (item 2 above), with the limits Amazon states.
 - They do not show an AoF, or anyone, spending a defender's AI investigator allowance. No public case of Agentic Service Degradation exists, and this page does not claim one.
+- **Takeaway.** Treat AoF-speed alert volume as load on your own AI allowance. Before a campaign, know how many alerts your automated triage can pay for, set a token budget for it, and group repeated events before any paid AI look. The actions are in [controls.md](controls.md).
 - A report that names no meter, bill, quota, or spent allowance is scored 0 of 4. The FBI's 13 November FLASH and 5 December PSA are both 0 of 4 in [trade-winds.md](trade-winds.md).
 
 ## Indicators and defense
