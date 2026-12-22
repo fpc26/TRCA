@@ -325,3 +325,11 @@ Wind. 0 of 4. None of the four classes.
 Found: 0 of 4. FBI, 5 December 2026, Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector (PSA I-120526-PSA). BleepingComputer, 6 December 2026, is the news outlet. The FBI says core containment should be configured to execute automatically. The PSA names no bill, quota, or spent allowance.
 
 [Source](https://www.ic3.gov/PSA/2026/PSA261205)
+
+### 22 December 2026 — A technology leader warns that AI attacks raise defense costs
+
+Wind. 0 of 4. None of the four classes.
+
+Found: 0 of 4. SecurityOnline, 22 December 2026, Satya Nadella Warns AI Cyberattacks Raise Defense Costs, reporting a post covered by Neowin, 21 December 2026. The post says AI agents let attackers launch sustained attacks that once needed large teams, and that the time to test a critical patch could fall from about a week to minutes. It warns that each stronger model could make businesses pay more just to stay as secure, calling this a permanent tax. The article names no bill, quota, or spent allowance, and no defender's AI allowance. Context only. Not a case of Agentic Service Degradation.
+
+[Source](https://securityonline.info/satya-nadella-ai-cyberattacks-defense-costs/)

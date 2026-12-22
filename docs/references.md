@@ -94,3 +94,8 @@ Context for [agentic-offensive-frameworks.md](agentic-offensive-frameworks.md). 
 - Microsoft Security Research and Threat Intelligence, 21 Oct 2026, AI-driven, large-scale nation-state campaign using ARTEX enables supply chain compromise. https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/
 - The Hacker News, Swati Khandelwal, 16 Nov 2026, Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys. Amazon cannot verify the outcomes the agents reported. No invoice. https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html
 - Elastic Security, Potential Agentic Offensive Frameworks User Agent, detection rule. Cited for the term only. https://www.elastic.co/guide/en/security/current/potential-agentic-offensive-frameworks-user-agent.html
+
+## Filed 22 Dec 2026
+
+- SecurityOnline, 22 Dec 2026, Satya Nadella Warns AI Cyberattacks Raise Defense Costs. Context, 0 of 4. https://securityonline.info/satya-nadella-ai-cyberattacks-defense-costs/
+- Neowin, Justin Luna, 21 Dec 2026, Microsoft CEO Satya Nadella urges stronger, cheaper defenses against AI cyberattacks. The outlet the SecurityOnline article reports. https://www.neowin.net/news/microsoft-ceo-satya-nadella-urges-stronger-cheaper-defenses-against-ai-cyberattacks/

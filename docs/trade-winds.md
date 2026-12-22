@@ -232,3 +232,12 @@ ARTEX is an open-source, LLM-driven agentic framework that the FBI says threat a
 FBI, 5 December 2026, [Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector](https://www.ic3.gov/PSA/2026/PSA261205) (PSA I-120526-PSA). BleepingComputer, 6 December 2026, [FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/), is the news outlet.
 
 The FBI calls ARTEX “one example of a broader shift” to largely automated attacks and says core containment, such as revoking compromised credentials and isolating affected systems, should be configured to execute automatically. It also recommends short-lived machine credentials, API rate limits, and human validation before an internal AI tool that reads untrusted outside content can start payments or change records. The PSA names no bill, quota, or spent allowance. Context for why defenders will automate. Not a case of Agentic Service Degradation. See [agentic-soc.md](agentic-soc.md).
+
+## 22 December 2026 — a technology leader warns that AI attacks raise defense costs
+
+**Classes:** none.
+**Found:** 0 of 4.
+
+SecurityOnline, 22 December 2026, [Satya Nadella Warns AI Cyberattacks Raise Defense Costs](https://securityonline.info/satya-nadella-ai-cyberattacks-defense-costs/). Neowin, 21 December 2026, [Microsoft CEO Satya Nadella urges stronger, cheaper defenses against AI cyberattacks](https://www.neowin.net/news/microsoft-ceo-satya-nadella-urges-stronger-cheaper-defenses-against-ai-cyberattacks/), is the outlet it reports.
+
+The post says AI agents let attackers launch sustained attacks that once needed large teams, and that the time to test a critical patch could fall from about a week to minutes. It warns that each stronger model could make businesses pay more just to stay as secure, calling this a permanent tax. The article names no bill, quota, or spent allowance, and no defender's AI allowance. Context for the speed and cost of AI-driven attacks. Not a case of Agentic Service Degradation. See [agentic-soc.md](agentic-soc.md).

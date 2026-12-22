@@ -67,7 +67,7 @@ Security Affairs, 21 Sep 2026, *The Target Is No Longer the Model. It’s the Ag
 
 Agentic Service Degradation is not documented in the wild. The stolen-key cluster is the table above.
 
-Direction that is not a case is in [trade-winds.md](trade-winds.md): Token Torching, the Kaspersky Denial-of-Wallet note, the Security Affairs piece on the agent as the target, the ZDNET LLMjacking note, the published investigator meters, and Dark Reading, 5 October 2026, and the FBI’s 13 November 2026 FLASH and 5 December 2026 PSA on agentic offensive frameworks. Cases stay on this page.
+Direction that is not a case is in [trade-winds.md](trade-winds.md): Token Torching, the Kaspersky Denial-of-Wallet note, the Security Affairs piece on the agent as the target, the ZDNET LLMjacking note, the published investigator meters, and Dark Reading, 5 October 2026, and the FBI’s 13 November 2026 FLASH and 5 December 2026 PSA on agentic offensive frameworks, and the 22 December 2026 report of a technology leader warning that AI attacks raise defense costs. Cases stay on this page.
 
 ## Adjacent, not a hostile case: large work-AI bills
 
